@@ -1,7 +1,7 @@
 {
   "id": "moc-nav",
   "name": "MOC Navigation",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Replaces the file tree with a Map of Content: navigation built from the links in your home note.",
   "author": "Ole Eskild Steensen",
   "regions": {
